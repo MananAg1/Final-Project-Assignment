@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elegance 'ND' Trimmers| Where Elegance Meets Grooming</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #000000;
+      color: #C0C0C0;
+      scroll-behavior: smooth;
+    }
+    /* Navbar */
+    .navbar {
+      background-color: #800020;
+    }
+    .navbar-brand, .nav-link {
+      color: #000000 !important;
+      font-weight: 600;
+    }
+    .nav-link:hover {
+      color: #ffffff !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('[ADD PHOTO HERE]') center/cover no-repeat;
+      color: #800020;
+      text-align: center;
+      padding: 160px 20px;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgb(0, 0, 0);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      color: #757575;
+    }
+
+    /* Section Titles */
+    .section-title {
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 40px;
+      color: #800020;
+    }
+
+    /* About */
+    #about {
+      padding: 80px 0;
+    }
+
+    /* Services */
+    #services {
+      background-color: #000000;
+      padding: 80px 0;
+    }
+    .service-card {
+      border: none;
+      border-radius: 15px;
+      background-color: #800020;
+      box-shadow: 0 4px 8px #ffffff(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 16px #ffffff(255, 255, 255);
+    }
+    .service-card img {
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    /* Testimonials */
+    #testimonials {
+      padding: 80px 0;
+      background-color: #000000;
+    }
+
+    /* Appointment Form */
+    #appointment {
+      background-color: #000000;
+      padding: 80px 0;
+    }
+    .form-control {
+      border-radius: 10px;
+      border: 1px solid #800020;
+    }
+    .btn-gold {
+      background-color: #800020;
+      color: #000000;
+      border-radius: 10px;
+      padding: 10px 30px;
+      border: none;
+    }
+    .btn-gold:hover {
+      background-color: #b88a4a;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #800020;
+      color: #C0C0C0;
+      padding: 20px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Elegance 'ND' Trimmers</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#appointment">Book Appointment</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero d-flex align-items-center justify-content-center">
+    <div class="hero-content" data-aos="fade-up">
+      <h1>Elegance 'ND' Trimmers</h1>
+      <p>Where Elegance Meets Grooming</p>
+      <a href="#appointment" class="btn btn-gold mt-3">Book Appointment</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" data-aos="fade-up">
+    <div class="container text-center">
+      <h2 class="section-title">About Us</h2>
+      <p>At <strong>Elegance 'ND' Trimmers</strong>, we redefine elegance with expert styling, precision grooming, and luxurious care. Our team of professionals ensures that every client experiences top-notch service in a calm, modern environment.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-3" data-aos="zoom-in">
+          <div class="card service-card">
+            <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Haircut">
+            <div class="card-body text-center">
+              <h5>Haircut & Styling</h5>
+              <p>Modern, classic, or bold looks—crafted for every personality.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card service-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmpTyxu4n6iA7WLNhl21IWuystPwBOxNVmCg&s" class="card-img-top" alt="Beard Grooming">
+            <div class="card-body text-center">
+              <h5>Beard Grooming</h5>
+              <p>Sharp trims and detailed care for the perfect beard style.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card service-card">
+            <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Hair Spa">
+            <div class="card-body text-center">
+              <h5>Hair Spa & Coloring</h5>
+              <p>Rejuvenate your hair with our spa and coloring treatments.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card service-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRKFIC5qILeAzDqRSsWcY2ih-S-jrDVwB8ZA&s" class="card-img-top" alt="Skin Treatments">
+            <div class="card-body text-center">
+              <h5>Skin & Facial Treatments</h5>
+              <p>Glow naturally with our personalized skincare services.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">What Clients Say</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-right">
+          <div class="p-4 border rounded shadow-sm bg-black">
+            <p>“The haircut and styling were just perfect. Love the hospitality!”</p>
+            <h6>– Rahul S.</h6>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="p-4 border rounded shadow-sm bg-black">
+            <p>“Best grooming experience ever! Clean, classy, and professional.”</p>
+            <h6>– Neha T.</h6>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-left">
+          <div class="p-4 border rounded shadow-sm bg-black">
+            <p>“Their spa service is amazing. My hair feels so refreshed!”</p>
+            <h6>– Aman P.</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment -->
+  <section id="appointment">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Book an Appointment</h2>
+      <form class="mx-auto" style="max-width: 600px;" data-aos="zoom-in">
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Your Name" required>
+        </div>
+        <div class="mb-3">
+          <input type="tel" class="form-control" placeholder="Phone Number" required>
+        </div>
+        <div class="mb-3">
+          <input type="date" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <select class="form-control" required>
+            <option value="">Select Service</option>
+            <option>Haircut & Styling</option>
+            <option>Beard Grooming</option>
+            <option>Hair Spa & Coloring</option>
+            <option>Skin & Facial Treatments</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-gold w-100">Confirm Appointment</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" data-aos="fade-up">
+    <div class="container text-center py-5">
+      <h2 class="section-title">Contact Us</h2>
+      <p>📍 Address: [Plot-21, Radha Damodar ji ki Gali, Near Shree Ram Mandir, Shree Hanuman Nagar, Jaipur]</p>
+      <p>📞 Phone: [8306x-xxx78]</p>
+      <p>📧 Email: [elegancendtrimmers.salon@gmail.com]</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Elegance 'ND' Trimemers | Designed by Manan Agrawal</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>
